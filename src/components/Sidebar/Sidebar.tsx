@@ -23,7 +23,7 @@ interface SidebarProps {
 
 const Sidebar = ({ onChatSelect, onProfileClick, activeChatId }: SidebarProps) => {
     return (
-        <aside className='h-100vh flex flex-col bg-[#0f0f0f] border-r border-white/10 relative overflow-hidden'>
+        <aside className='h-screen flex flex-col bg-[#0f0f0f] border-r border-white/10 relative overflow-hidden'>
             <div className='p-6 pt-3 shrink-0'>
                 <Logo onChatSelect={onChatSelect} />
             </div>

@@ -32,7 +32,7 @@ export default function RootLayout({
       className={cn("h-full", "antialiased", geistSans.variable, geistMono.variable, "font-sans", inter.variable)}
     >
       <Analytics />
-      <body className="h-100vh flex flex-col">{children}</body>
+      <body className="h-screen flex flex-col">{children}</body>
     </html>
   );
 }

@@ -148,7 +148,7 @@ const ChatComponent = ({ activeChat: propActiveChat, onBack }: any) => {
   if (!activeChat) return <div className="flex-1 flex items-center justify-center text-white/20">Select a chat</div>;
 
   return (
-    <main className='flex-1 flex flex-col h-100vh bg-[#0D0B0F] relative'>
+    <main className='flex-1 flex flex-col h-screen bg-[#0D0B0F] relative'>
       <ChatHeader
         activeChat={activeChat}
         onBack={onBack}
