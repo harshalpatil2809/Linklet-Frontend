@@ -91,7 +91,7 @@ const RegisterPage = () => {
   };
 
   return (
-    <main className="relative isolate min-h-screen w-full overflow-x-hidden overflow-y-auto bg-(--color-bg) text-(--color-text) md:overflow-y-hidden">
+    <main className="relative isolate h-screen w-full overflow-x-hidden overflow-y-auto bg-(--color-bg) text-(--color-text) md:overflow-y-hidden">
 
       {/* Same forest background as Login page */}
       <Image

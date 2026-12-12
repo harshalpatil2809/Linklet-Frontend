@@ -94,7 +94,7 @@ const LoginContent = () => {
 
   return (
     
-    <main className="relative isolate min-h-screen overflow-hidden bg-(--color-bg) text-(--color-text)">
+    <main className="relative isolate h-screen overflow-hidden bg-(--color-bg) text-(--color-text)">
 
 
       {
